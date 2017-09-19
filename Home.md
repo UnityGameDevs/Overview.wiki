@@ -1,4 +1,4 @@
-This is a group for creating Unity games.  1 every 3 months.
+This is an open group for creating Unity games.  1 every 3 months.
 Discussions on Discord: [https://discord.gg/6qja9N](https://discord.gg/6qja9N)
 
 Broken into:
